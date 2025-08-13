@@ -74,6 +74,15 @@ The tool automatically detects the correct Claude settings path based on your op
 - **macOS**: `~/.claude/settings.json` 
 - **Linux**: `~/.claude/settings.json`
 
+## Development
+
+For developers who want to contribute or publish this package, see [PUBLISH.md](./PUBLISH.md) for publishing instructions.
+
+### Quick Publish
+```bash
+npm run release
+```
+
 ## License
 
 MIT
