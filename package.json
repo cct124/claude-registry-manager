@@ -28,5 +28,6 @@
   },
   "engines": {
     "node": ">=14.0.0"
-  }
+  },
+  "homepage": "https://github.com/cct124/claude-registry-manager"
 }
