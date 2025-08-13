@@ -1,6 +1,6 @@
 {
   "name": "claude-registry-manager",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A CLI tool to manage Claude Code settings and switch between different API providers",
   "main": "index.js",
   "bin": {
