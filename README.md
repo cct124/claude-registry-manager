@@ -34,16 +34,19 @@ crm current --show-url
 crm use <registry-name>
 ```
 
-### Switch locally (temporary)
-```bash
-crm use <registry-name> -l
-# or
-crm use <registry-name> --local
-```
-
 ### Add a new registry
 ```bash
 crm add <registry-name> <base-url> <auth-token>
+```
+
+### Delete a registry
+```bash
+crm del <registry-name>
+```
+
+### Rename a registry
+```bash
+crm rename <old-name> <new-name>
 ```
 
 ## Examples
@@ -64,6 +67,12 @@ crm current
 
 # Show current registry URL
 crm current -u
+
+# Delete a registry
+crm del custom-provider
+
+# Rename a registry
+crm rename anthropic official-anthropic
 ```
 
 ## Cross-platform Support

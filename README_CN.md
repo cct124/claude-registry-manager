@@ -44,16 +44,6 @@ crm use <注册表名称>
 
 切换到指定的注册表，这会更新 Claude Code 的设置文件并设置为全局默认。
 
-### 本地切换（临时切换）
-
-```bash
-crm use <注册表名称> -l
-# 或者
-crm use <注册表名称> --local
-```
-
-仅更新当前的 Claude Code 设置，不改变全局默认注册表。
-
 ### 添加新注册表
 
 ```bash
@@ -61,6 +51,22 @@ crm add <注册表名称> <基础URL> <认证令牌>
 ```
 
 添加一个新的 API 提供商注册表配置。
+
+### 删除注册表
+
+```bash
+crm del <注册表名称>
+```
+
+删除指定的注册表配置。如果删除的是当前使用的注册表，会自动清除当前注册表设置。
+
+### 重命名注册表
+
+```bash
+crm rename <旧名称> <新名称>
+```
+
+重命名指定的注册表。如果重命名的是当前使用的注册表，会自动更新当前注册表设置。
 
 ## 使用示例
 
@@ -86,8 +92,11 @@ crm current
 # 显示当前注册表的 URL
 crm current -u
 
-# 临时切换到其他注册表（不改变全局默认）
-crm use openrouter -l
+# 删除注册表
+crm del custom-provider
+
+# 重命名注册表
+crm rename anthropic official-anthropic
 ```
 
 ## 跨平台支持

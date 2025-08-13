@@ -28,7 +28,6 @@ program
 program
   .command('use <registry>')
   .description('Change registry to registry')
-  .option('-l, --local', 'Switch local registry')
   .action((registry, options) => {
     commands.use(registry, options);
   });
@@ -38,6 +37,20 @@ program
   .description('Add one custom registry')
   .action((registry, url, token) => {
     commands.add(registry, url, token);
+  });
+
+program
+  .command('del <registry>')
+  .description('Delete one custom registry')
+  .action((registry) => {
+    commands.del(registry);
+  });
+
+program
+  .command('rename <registryName> <newName>')
+  .description('Set custom registry name')
+  .action((registryName, newName) => {
+    commands.rename(registryName, newName);
   });
 
 program.parse();
